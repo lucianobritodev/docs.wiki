@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 A mensagem de commit é algo importante dentro de cada projeto, porém ainda negligenciado por maior parte dos devs. As vezes por priorizar a agilidade na entrega, escrevem mensagens mais curtas, mas que não expressam o peso, escopo e descrição das alteração que estão sendo realizadas. Em outros casos, simplesmente desconhecerem ferramentas disponíveis dentro do git.
 
 Visando preencher esse gap, esse artigo propõe trazer mais informações sobre como escrever commit messages com mais precisão.
