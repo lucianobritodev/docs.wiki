@@ -60,7 +60,7 @@
 | **git checkout --track -b outra_branch origin/nome_da_branch** | faz o mesmo que o anterior, mas dá outro nome para a branch local.                           | 
 | **git commit arquivo -m "Mensagem"**                           | faz o commit do arquivo digitando a mensagem de commit direto no prompt.                     | 
 | **git commit -m "Mensagem"**                                   | o mesmo que o anterior porém commitará todos os arquivos da área de staged.                  | 
-| **git commit --amend**                                         | permite a alteração da mensagem do ultimo commit                                             | 
+| **git commit --amend**                                         | permite a inclusão de alterações no ultimo commit                                             | 
 | **git commit --amend -m "message"**                            | o mesmo do anterior, mas permite passar a mensager diretamente sem abrir um editor           | 
 | **git commit --amend --no-edit**                               | permite commitar e incluir arquivos da área de staged no ultimo commit realizado             | 
 | **git merge**                                                  | mescla todos os commits de outras branchs à branch master.                                   | 
